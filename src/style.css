@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bleu: #0f172a;
+  --color-vert: #6366f1;
+  --color-turquoise: #ec4899;
+  --color-blanc: #f8fafc;
+  --color-jaune: #f59e0b;
+
+  --spacing-page: 6vw;
+  --font-sans: 'Montserrat', sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-bleu bg-slate-50 antialiased;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  summary:focus-visible,
+  input:focus-visible {
+    @apply outline-3 outline-vert outline-offset-3;
+  }
+}
