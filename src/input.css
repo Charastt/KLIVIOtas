@@ -132,13 +132,6 @@
     @apply mb-10 text-center text-[1.6rem] font-extrabold sm:text-left sm:text-[1.8rem];
   }
 
-  .etoile {
-    @apply text-[0.9rem] text-jaune;
-  }
-
-  .etoile-vide {
-    @apply text-[0.9rem] text-jaune opacity-35;
-  }
 
   .notes {
     @apply my-[0.4rem] flex items-center gap-1;
@@ -319,7 +312,7 @@
   }
 
   .btn-voir {
-    @apply mt-10 self-center bg-bleu text-white sm:mt-12;
+    @apply mt-10 self-center bg-bleu text-white rounded-full sm:mt-12;
   }
 
   .formations-sombre .prix,
