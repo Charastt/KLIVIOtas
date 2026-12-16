@@ -4,58 +4,59 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Klivio - Formations en ligne en développement personnel</title>
+    <title>Codeo - Formations en ligne en développement</title>
     <meta name="description"
-        content="Klivio, la plateforme de formations en ligne en développement personnel : prise de parole, gestion du stress, travail en équipe, leadership et bien plus.">
+        content="Codeo, la plateforme de formations en ligne en développement : prise de parole, gestion du stress, travail en équipe, leadership et bien plus.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;family=Montserrat:wght@400;500;600;700;800&amp;display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link href="./dist/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="src/output.css">
 </head>
 
 <body>
 
     <header class="header">
-        <a href="#" class="logo">
-            <img src="images/logo.png" alt="Logo de Klivio - Accueil" width="430" height="155">
+        <a href="#" class="logo" aria-label="Codeo - Accueil">
+            <img src="images/logo-codeo.png" alt="" width="160" height="160">
+            <span aria-hidden="true">codeo<span class="curseur">_</span></span>
         </a>
 
-        <nav class="header-nav" aria-label="Navigation principale">
-            <a href="#formations" class="nav-link">Les formations</a>
+        <nav class="nav" aria-label="Navigation principale">
+            <a href="#formations" class="nav-lien"><span class="prefixe" aria-hidden="true">~/</span>projets</a>
         </nav>
 
-        <div class="header-search" role="search">
-            <form action="#" method="get" class="barre-recherche">
-                <label for="champ-recherche" class="sr-only">Rechercher une formation</label>
-                <input id="champ-recherche" name="q" type="search" placeholder="Rechercher">
-                <button type="submit" class="btn-recherche" aria-label="Lancer la recherche">
-                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-                </button>
-            </form>
-        </div>
-
-        <div class="header-actions">
-            <a href="#" class="btn btn-connexion">Connexion</a>
-            <a href="#" class="btn btn-inscription">Inscription</a>
-        </div>
-
-        <details class="menu-mobile">
-            <summary class="menu-mobile-bouton" aria-label="Ouvrir le menu">
-                <i class="fa-solid fa-bars" aria-hidden="true"></i>
-            </summary>
-            <div class="menu-mobile-contenu">
-                <a href="#formations" class="nav-link">Les formations</a>
-                <form action="#" method="get" class="barre-recherche">
-                    <label for="champ-recherche-mobile" class="sr-only">Rechercher une formation</label>
-                    <input id="champ-recherche-mobile" name="q" type="search" placeholder="Rechercher">
-                    <button type="submit" class="btn-recherche" aria-label="Lancer la recherche">
+        <div class="zone-recherche" role="search">
+            <form action="#" method="get" class="recherche">
+                    <label for="champ-recherche" class="sr-only">Rechercher un projet</label>
+                    <input id="champ-recherche" name="q" type="search" placeholder="grep projet" class="recherche-champ">
+                    <button type="submit" class="recherche-btn" aria-label="Lancer la recherche">
                         <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
                     </button>
                 </form>
-                <a href="#" class="btn btn-connexion">Connexion</a>
-                <a href="#" class="btn btn-inscription">Inscription</a>
+        </div>
+
+        <div class="actions">
+            <a href="#" class="btn btn-connexion"><span class="prefixe" aria-hidden="true">./</span>connexion</a>
+            <a href="#" class="btn btn-inscription"><span class="prefixe-sudo" aria-hidden="true">sudo </span>inscription</a>
+        </div>
+
+        <details class="menu-mobile">
+            <summary class="menu-bouton" aria-label="Ouvrir le menu">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </summary>
+            <div class="menu-contenu">
+                <a href="#formations" class="nav-lien"><span class="prefixe" aria-hidden="true">~/</span>projets</a>
+                <form action="#" method="get" class="recherche">
+                    <label for="champ-recherche-mobile" class="sr-only">Rechercher un projet</label>
+                    <input id="champ-recherche-mobile" name="q" type="search" placeholder="grep projet" class="recherche-champ">
+                    <button type="submit" class="recherche-btn" aria-label="Lancer la recherche">
+                        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    </button>
+                </form>
+                <a href="#" class="btn btn-connexion"><span class="prefixe" aria-hidden="true">./</span>connexion</a>
+                <a href="#" class="btn btn-inscription"><span class="prefixe-sudo" aria-hidden="true">sudo </span>inscription</a>
             </div>
         </details>
     </header>
@@ -63,220 +64,136 @@
     <main>
         <section class="hero" aria-labelledby="hero-titre">
             <div class="hero-contenu">
-                <h1 id="hero-titre">Klivio, l'allié de votre progression</h1>
-                <p class="hero-slogan">Les meilleures formations sur le développement personnel</p>
-                <a href="#formations" class="btn btn-hero">En savoir plus</a>
+                <h1 id="hero-titre" class="hero-titre">Codeo, project de création de développement</h1>
+                <p class="hero-slogan">Les meilleures élement à connaitre sur le développement</p>
+                <a href="#formations" class="btn btn-blanc">En savoir plus</a>
             </div>
         </section>
 
         <section id="formations" class="formations" aria-labelledby="populaires-titre">
-            <h2 id="populaires-titre" class="titre-section">Les formations populaires</h2>
-            <div class="forma">
+            <h2 id="populaires-titre" class="titre-section">Les langage populaires</h2>
+            <div class="grille-cartes">
                 <article class="carte">
-                    <div class="imagecourse">
-                        <img src="images/img-course.png" alt="Formation Parler en public" width="305" height="206">
-                        <p class="forme-prix">
+                    <div class="carte-image">
+                        <img src="images/img-course2.png" alt="Formation Parler en public" width="305" height="206">
+                        <p class="prix">
                             <span class="prix-actuel">15,99 €</span>
-                            <span class="sr-only">au lieu de</span>
-                            <span class="ancien-prix">60 €</span>
                         </p>
                     </div>
-                    <h3>Parler en public</h3>
-                    <p class="carte-auteur">Sonia Lefèvre | Coach prise de parole</p>
-                    <div class="ligne-icones">
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                    </div>
-                    <p class="carte-description">Gagnez en aisance et captez votre auditoire</p>
+                    <h3 class="carte-titre">Parler en public</h3>
+                    <p class="carte-texte">Sonia Lefèvre | Coach prise de parole</p>
+                    <p class="carte-texte">Gagnez en aisance et captez votre auditoire</p>
                 </article>
                 <article class="carte">
-                    <div class="imagecourse">
-                        <img src="images/img-course.png" alt="Formation Gérer le stress" width="305" height="206">
-                        <p class="forme-prix">
+                    <div class="carte-image">
+                        <img src="images/img-course1.png" alt="Formation Gérer le stress" width="305" height="206">
+                        <p class="prix">
                             <span class="prix-actuel">15,99 €</span>
-                            <span class="sr-only">au lieu de</span>
-                            <span class="ancien-prix">60 €</span>
                         </p>
                     </div>
-                    <h3>Gérer le stress</h3>
-                    <p class="carte-auteur">Lucie Garnier | Formatrice</p>
-                    <div class="ligne-icones">
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune2" aria-hidden="true"></i>
-                    </div>
-                    <p class="carte-description">Apprenez à rester serein face aux défis</p>
+                    <h3 class="carte-titre">Gérer le stress</h3>
+                    <p class="carte-texte">Lucie Garnier | Formatrice</p>
+                    <p class="carte-texte">Apprenez à rester serein face aux défis</p>
                 </article>
                 <article class="carte">
-                    <div class="imagecourse">
-                        <img src="images/img-course.png" alt="Formation Travailler en équipe" width="305" height="206">
-                        <p class="forme-prix">
+                    <div class="inline-block rounded-2xl bg-gradient-to-tr from-indigo-500
+                     via-purple-500 to-pink-500 p-1 shadow-xl carte-image">
+                        <img src="images/php.jpg" alt="Formation Travailler en équipe" width="305" height="206">
+                        <p class="prix">
                             <span class="prix-actuel">15,99 €</span>
                             <span class="sr-only">au lieu de</span>
-                            <span class="ancien-prix">60 €</span>
+                            <span class="prix-ancien">60 €</span>
                         </p>
                     </div>
-                    <h3>Travailler en équipe</h3>
-                    <p class="carte-auteur">David Moreau | Expert</p>
-                    <div class="ligne-icones">
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
+                    <h3 class="carte-titre">Travailler en équipe</h3>
+                    <p class="carte-texte">David Moreau | Expert</p>
+                    <div class="notes">
+                        <span class="sr-only">Note : 5 sur 5</span>
                     </div>
-                    <p class="carte-description">Collaborez efficacement, même à distance</p>
+                    <p class="carte-texte">Collaborez efficacement, même à distance</p>
                 </article>
                 <article class="carte">
-                    <div class="imagecourse">
-                        <img src="images/img-course.png" alt="Formation Gérer son temps" width="305" height="206">
-                        <p class="forme-prix">
+                    <div class="carte-image">
+                        <img src="images/node.jpg" alt="Formation Gérer son temps" width="305" height="206">
+                        <p class="prix">
                             <span class="prix-actuel">15,99 €</span>
                             <span class="sr-only">au lieu de</span>
-                            <span class="ancien-prix">60 €</span>
+                            <span class="prix-ancien">60 €</span>
                         </p>
                     </div>
-                    <h3>Gérer son temps</h3>
-                    <p class="carte-auteur">Claire Dumas | Coach organisation</p>
-                    <div class="ligne-icones">
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune2" aria-hidden="true"></i>
-                    </div>
-                    <p class="carte-description">Optimisez vos journées et gagnez en efficacité</p>
+                    <h3 class="carte-titre">Gérer son temps</h3>
+                    <p class="carte-texte">Claire Dumas | Coach organisation</p>
+                    <p class="carte-texte">Optimisez vos journées et gagnez en efficacité</p>
                 </article>
             </div>
-            <a href="#formations" class="btn btn-herov2">Voir plus de formations</a>
+            <a href="#formations" class="btn btn-voir">Voir plus de formations</a>
         </section>
 
         <section id="recformations" class="formations formations-sombre" aria-labelledby="recentes-titre">
             <h2 id="recentes-titre" class="titre-section">Les formations récentes</h2>
-            <div class="forma">
+            <div class="grille-cartes">
                 <article class="carte">
-                    <div class="imagecourse">
-                        <img src="images/img-course.png" alt="Formation Mieux communiquer" width="305" height="206">
-                        <p class="forme-prix">
+                    <div class="carte-image">
+                        <img src="images/python.jpg" alt="Formation Mieux communiquer" width="305" height="206">
+                        <p class="prix">
                             <span class="prix-actuel">15,99 €</span>
-                            <span class="sr-only">au lieu de</span>
-                            <span class="ancien-prix">60 €</span>
                         </p>
                     </div>
-                    <h3>Mieux communiquer</h3>
-                    <p class="carte-auteur">Julien Martel | Coach en comm.</p>
-                    <div class="ligne-icones">
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                    </div>
-                    <p class="carte-description">Améliorez vos échanges et votre impact relationnel</p>
+                    <h3 class="carte-titre">Mieux communiquer</h3>
+                    <p class="carte-texte">Julien Martel | Coach en comm.</p>
+                    <p class="carte-texte">Améliorez vos échanges et votre impact relationnel</p>
                 </article>
                 <article class="carte">
-                    <div class="imagecourse">
-                        <img src="images/img-course.png" alt="Formation Maîtriser ses émotions" width="305"
-                            height="206">
-                        <p class="forme-prix">
+                    <div class="carte-image">
+                        <img src="images/java-coffee-cup-logo.jpg" alt="Formation Maîtriser ses émotions" width="305" height="206">
+                        <p class="prix">
                             <span class="prix-actuel">15,99 €</span>
-                            <span class="sr-only">au lieu de</span>
-                            <span class="ancien-prix">60 €</span>
                         </p>
                     </div>
-                    <h3>Maîtriser ses émotions</h3>
-                    <p class="carte-auteur">Amel Benali | Psy. du travail</p>
-                    <div class="ligne-icones">
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                    </div>
-                    <p class="carte-description">Développez calme et intelligence émotionnelle</p>
+                    <h3 class="carte-titre">Maîtriser ses émotions</h3>
+                    <p class="carte-texte">Amel Benali | Psy. du travail</p>
+                    <p class="carte-texte">Développez calme et intelligence émotionnelle</p>
                 </article>
                 <article class="carte">
-                    <div class="imagecourse">
-                        <img src="images/img-course.png" alt="Formation Résoudre les problèmes" width="305"
-                            height="206">
-                        <p class="forme-prix">
+                    <div class="carte-image">
+                        <img src="images/vscode.jpg" alt="Formation Résoudre les problèmes" width="305" height="206">
+                        <p class="prix">
                             <span class="prix-actuel">15,99 €</span>
-                            <span class="sr-only">au lieu de</span>
-                            <span class="ancien-prix">60 €</span>
                         </p>
                     </div>
-                    <h3>Résoudre les problèmes</h3>
-                    <p class="carte-auteur">Thomas Rivière | Expert</p>
-                    <div class="ligne-icones">
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune2" aria-hidden="true"></i>
-                    </div>
-                    <p class="carte-description">Analysez, décidez et trouvez des solutions durables</p>
+                    <h3 class="carte-titre">Résoudre les problèmes</h3>
+                    <p class="carte-texte">Thomas Rivière | Expert</p>
+                    <p class="carte-texte">Analysez, décidez et trouvez des solutions durables</p>
                 </article>
                 <article class="carte">
-                    <div class="imagecourse">
-                        <img src="images/img-course.png" alt="Formation Leadership positif" width="305" height="206">
-                        <p class="forme-prix">
+                    <div class="carte-image">
+                        <img src="images/C_Sharp_Logo_2023.jpg" alt="Formation Leadership positif" width="305" height="206">
+                        <p class="prix">
                             <span class="prix-actuel">15,99 €</span>
-                            <span class="sr-only">au lieu de</span>
-                            <span class="ancien-prix">60 €</span>
                         </p>
                     </div>
-                    <h3>Leadership positif</h3>
-                    <p class="carte-auteur">Marc Nguyen | Consultant</p>
-                    <div class="ligne-icones">
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune2" aria-hidden="true"></i>
-                    </div>
-                    <p class="carte-description">Inspirez, motivez et fédérez votre équipe</p>
+                    <h3 class="carte-titre">Leadership positif</h3>
+                    <p class="carte-texte">Marc Nguyen | Consultant</p>
+                    <p class="carte-texte">Inspirez, motivez et fédérez votre équipe</p>
                 </article>
             </div>
-            <a href="#recformations" class="btn btn-herov2">Voir plus de formations</a>
+            <a href="#recformations" class="btn btn-voir">Voir plus de formations</a>
         </section>
 
-        <section id="avis" class="avis-clients" aria-labelledby="avis-titre">
-            <h2 id="avis-titre" class="titre-section">Avis clients</h2>
+        <section id="avis" class="avis" aria-labelledby="avis-titre">
+            <h2 id="avis-titre" class="titre-section titre-centre">Structure IA</h2>
             <div class="avis-liste">
-                <article class="avis">
-                    <img src="images/juliette.png" alt="Photo de Juliette, une femme aux cheveux blonds en chemisier orange, souriante" 
-                    width="139" height="139" class="avis-photo">
-                    <h3 class="avis-nom">Juliette</h3>
-                    <div class="ligne-icones">
-                        <span class="sr-only">Note : 5 sur 5</span>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                    </div>
+                <article class="avis-carte">
+                    <img src="images/juliette.png" alt="Photo de Juliette, une femme aux cheveux blonds en chemisier orange, souriante" width="139" height="139" class="avis-photo">
+                    <h3 class="avis-nom">Claude</h3>
                     <p class="avis-texte">J’ai trouvé le parcours très bien structuré : vidéos courtes, quizzes
                         pertinents et projets pratiques qui m’ont permis d’appliquer immédiatement les notions.
                         L’interface est claire et la progression est motivante — parfait pour se former en autonomie.
                     </p>
                 </article>
-                <article class="avis">
-                    <img src="images/camille.png" alt="Photo de Camille, une femme de profil portant un chapeau marron" 
-                    width="139" height="139" class="avis-photo">
-                    <h3 class="avis-nom">Camille</h3>
-                    <div class="ligne-icones">
-                        <span class="sr-only">Note : 5 sur 5</span>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star icone-jaune" aria-hidden="true"></i>
-                    </div>
+                <article class="avis-carte">
+                    <img src="images/camille.png" alt="Photo de Camille, une femme de profil portant un chapeau marron" width="139" height="139" class="avis-photo">
+                    <h3 class="avis-nom">ChatGPT</h3>
                     <p class="avis-texte">Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le
                         support et les corrections automatiques ont vraiment aidé. Idéal pour démarrer et progresser
                         rapidement.</p>
@@ -285,8 +202,8 @@
         </section>
 
         <section id="avantages" class="avantages" aria-labelledby="avantages-titre">
-            <div class="avantages-texte">
-                <h2 id="avantages-titre" class="titre-section">Les avantages Klivio</h2>
+            <div>
+                <h2 id="avantages-titre" class="titre-section">Les avantages de codeo</h2>
                 <ul class="liste-icones">
                     <li><i class="fa-solid fa-arrow-trend-up" aria-hidden="true"></i>Suivi de sa progression</li>
                     <li><i class="fa-regular fa-pen-to-square" aria-hidden="true"></i>Exercices et QCM pour la mise en pratique</li>
@@ -296,13 +213,13 @@
                     <li><i class="fa-regular fa-comment-dots" aria-hidden="true"></i>Espaces d’échanges dédiés pour poser ses questions sur les formations</li>
                 </ul>
             </div>
-            <img src="images/avantages.png" alt="Une femme souriante travaille sur un ordinateur portable posé sur un bureau en bois" width="606" height="395" class="avantages-photo" loading="lazy">
+            <img src="images/avantages.png" alt="Une femme souriante travaille sur un ordinateur portable posé sur un bureau en bois" width="606" height="395" loading="lazy">
         </section>
 
         <section id="devenir-formateur" class="formateur" aria-labelledby="formateur-titre">
-            <img src="images/become-author.png" alt="Un bureau avec un ordinateur et une personne qui prend des notes" width="608" height="407" class="formateur-photo" loading="lazy">
+            <img src="images/become-author.png" alt="Un bureau avec un ordinateur et une personne qui prend des notes" width="608" height="407" class="formateur-image" loading="lazy">
             <div class="formateur-texte">
-                <h2 id="formateur-titre" class="titre-section">Créez vos formations <span class="titre-desktop">avec Klivio</span></h2>
+                <h2 id="formateur-titre" class="titre-section">Créez vos programme<span class="titre-desktop">avec Klivio</span></h2>
                 <ul class="liste-icones">
                     <li><i class="fa-solid fa-hand-holding-dollar" aria-hidden="true"></i>Commission unique, au pourcentage sur les ventes</li>
                     <li><i class="fa-regular fa-heart" aria-hidden="true"></i>Mise en avant sur la plateforme</li>
@@ -315,9 +232,9 @@
 
         <section id="a-propos" class="a-propos" aria-labelledby="a-propos-titre">
             <div class="a-propos-texte">
-                <h2 id="a-propos-titre" class="titre-section">À propos de Klivio</h2>
+                <h2 id="a-propos-titre" class="titre-section">À propos de Codeo</h2>
                 <p>Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative. Nous nous engageons à assurer une rémunération équitable pour les créateurs de contenu, reconnaissant la qualité de leur travail.</p>
-                <p>Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité nécessaire pour explorer divers sujets. La transparence est au cœur de notre démarche, garantissant une clarté totale sur les formations que les instructeurs proposent. Ensemble, ces valeurs forment le socle d'une éducation enrichissante et équitable, guidant notre mission d'offrir des opportunités d'apprentissage de qualité.</p>
+                <p>Favorisant l'autonomie d'apprentissage, notre plateforme offre</p> 
             </div>
             <div class="a-propos-logo">
                 <img src="images/logo.png" alt="Logo Klivio" width="430" height="155" loading="lazy">
@@ -328,11 +245,11 @@
             <h2 id="contact-titre" class="titre-section">Nous contacter</h2>
             <form action="#" method="post" class="contact-form">
                 <label for="contact-nom" class="sr-only">Nom</label>
-                <input id="contact-nom" name="nom" type="text" placeholder="Nom" autocomplete="name" required>
+                <input id="contact-nom" name="nom" type="text" placeholder="Nom" autocomplete="name" required class="champ">
                 <label for="contact-email" class="sr-only">Email</label>
-                <input id="contact-email" name="email" type="email" placeholder="Email" autocomplete="email" required>
+                <input id="contact-email" name="email" type="email" placeholder="Email" autocomplete="email" required class="champ">
                 <label for="contact-message" class="sr-only">Votre message</label>
-                <textarea id="contact-message" name="message" rows="6" placeholder="Votre message" required></textarea>
+                <textarea id="contact-message" name="message" rows="6" placeholder="Votre message" required class="champ champ-message"></textarea>
                 <button type="submit" class="btn btn-envoyer">Envoyer</button>
             </form>
         </section>
@@ -341,19 +258,19 @@
     <footer class="footer">
         <div class="footer-haut">
             <img src="images/logo.png" alt="Klivio" width="430" height="155" class="footer-logo" loading="lazy">
-            <nav class="footer-bloc" aria-labelledby="mentions-titre">
+            <nav aria-labelledby="mentions-titre">
                 <h2 id="mentions-titre" class="footer-titre">Mentions légales</h2>
-                <ul>
+                <ul class="footer-liste">
                     <li><a href="#">CGU</a></li>
                     <li><a href="#">CGV</a></li>
                     <li><a href="#">FAQ</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
             </nav>
-            <div class="footer-bloc">
+            <div>
                 <h2 class="footer-titre">Coordonnées</h2>
                 <address>
-                    <ul class="footer-coordonnees">
+                    <ul class="footer-liste coordonnees">
                         <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>1 place république,<br>75003 Paris</span></li>
                         <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+33102030405">01.02.03.04.05</a></li>
                         <li><i class="fa-regular fa-envelope" aria-hidden="true"></i><a href="mailto:contact@klivio.fr">contact@klivio.fr</a></li>
@@ -361,13 +278,13 @@
                 </address>
             </div>
             <div class="footer-actions">
-                <a href="#" class="btn btn-connexion">Connexion</a>
-                <a href="#" class="btn btn-inscription">Inscription</a>
+                <a href="#" class="btn btn-blanc">Connexion</a>
+                <a href="#" class="btn btn-degrade">Inscription</a>
             </div>
         </div>
         <div class="footer-bas">
             <p>© Klivio - 2025</p>
-            <div class="footer-reseaux">
+            <div class="reseaux">
                 <p>Suivez - nous</p>
                 <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
                 <a href="#" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
