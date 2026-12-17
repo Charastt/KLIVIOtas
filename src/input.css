@@ -2,6 +2,13 @@
 @tailwind components;
 @tailwind utilities;
 
+@import "tailwindcss";
+
+@theme {
+  --font-montserrat: "Montserrat", sans-serif;
+}
+
+
 @layer base {
   *,
   ::before,
@@ -101,7 +108,7 @@
   button:focus-visible,
   summary:focus-visible,
   input:focus-visible {
-    @apply outline outline-[3px] outline-offset-[3px] outline-vert;
+    @apply outline outline-[3px] outline-offset-[3px] outline-black;
   }
 
   @keyframes clignote {
@@ -115,17 +122,37 @@
   }
 }
 
-@layer components {
+  @layer components {
+  .btn.btn-blanc {
+    @apply inline-flex items-center gap-3 rounded-lg border-2 border-transparent bg-white px-6 py-3.5 font-montserrat font-semibold text-bleu no-underline shadow-md transition-all duration-300 ease-out;
+  }
+
+  .btn.btn-blanc:hover {
+    @apply -translate-y-1 border-black shadow-[0_10px_25px_-5px_rgba(0,0,0,0.25)];
+  }
+
+  .btn.btn-blanc:active {
+    @apply translate-y-0 scale-95;
+  }
+
+  .btn.btn-blanc i {
+    @apply text-sm text-black transition-transform duration-300;
+  }
+
+  .btn.btn-blanc:hover i {
+    @apply translate-x-1.5;
+  }
+
   .btn {
     @apply inline-block rounded px-[1.3rem] py-[0.6rem] text-center text-[0.8rem] font-medium no-underline transition-opacity duration-200 hover:opacity-85;
   }
 
   .btn-blanc {
-    @apply bg-white text-bleu;
+    @apply mt-10 self-center bg-white text-bleu rounded-full sm:mt-12;
   }
 
   .btn-degrade {
-    @apply bg-degrade text-bleu;
+    @apply  self-center bg-black text-white rounded-full;
   }
 
   .titre-section {
@@ -149,13 +176,10 @@
     @apply mt-[0.2rem] w-[1.2rem] shrink-0 text-center;
   }
 
-  .header {
-    @apply relative flex min-h-[4.2rem] items-center justify-between 
-    gap-8 border-b-4 bg-noir 
-    bg-header-tech bg-[length:1440px_120px,100%_100%] 
-    bg-[position:right_center,center] 
-    bg-no-repeat px-marge py-3 text-white shadow-[0_4px_24px_rgba(0,0,0,0.5)];
-    border-image: linear-gradient(90deg, #ffffff, #8a8a8a 55%, #2a2a2a) 1;
+ .header {
+  @apply relative flex min-h-[4.2rem] items-center justify-between gap-8 border-b-4 bg-noir bg-[length:1440px_120px,100%_100%] bg-[position:right_center,center] bg-no-repeat px-marge py-3 text-white shadow-[0_4px_24px_rgba(0,0,0,0.5)];
+  background-image: url('../images/header-tech.svg'), linear-gradient(90deg, #000000 0%, #111111 55%, #1c1c1c 100%);
+  border-image: linear-gradient(90deg, #ffffff, #8a8a8a 55%, #2a2a2a) 1;
   }
 
   .logo {
@@ -240,11 +264,12 @@
   }
 
   .hero {
-    @apply flex items-center justify-center bg-hero
-     bg-cover bg-center bg-no-repeat 
-     px-6 pb-[1.8rem] pt-10 text-center sm:pb-10 md:min-h-[23.5rem] md:px-marge md:py-12;
-     
+  @apply flex items-center justify-center bg-cover bg-center bg-no-repeat px-6 pb-[1.8rem] pt-10 text-center sm:pb-10 md:min-h-[23.5rem] md:px-marge md:py-12;
+  background-image: 
+  linear-gradient(90deg, rgba(255, 255, 255, 0.85) 0%, rgba(220, 224, 230, 0.75) 100%)
+  , url('../images/bg-header.png');
   }
+
 
   .hero-contenu {
     @apply max-w-[55rem];
@@ -373,7 +398,7 @@
   }
 
   .formateur {
-    @apply flex flex-col gap-8 bg-black px-marge
+    @apply flex flex-col gap-8 bg-white px-marge
      py-10 sm:grid sm:grid-cols-1 sm:items-center sm:py-16 md:grid-cols-2 md:gap-16;
   }
 
@@ -442,16 +467,16 @@
   }
 
   .btn-envoyer {
-    @apply col-span-full w-full justify-self-center bg-vert text-bleu sm:max-w-[18rem];
+    @apply col-span-full w-full justify-self-center bg-black text-white sm:max-w-[18rem];
   }
 
   .footer {
-    @apply border-t-[0.9rem] bg-bleu px-marge pb-12 pt-10 text-center text-white sm:pb-24 sm:pt-[4.5rem] sm:text-left;
-    border-image: linear-gradient(90deg, #42e695, #1aa3ff) 1;
+    @apply border-t-[0.9rem] bg-stone-900 px-marge pb-12 pt-10 text-center text-white sm:pb-24 sm:pt-[4.5rem] sm:text-left;
+    border-image: linear-gradient(90deg,#cbcbcb , #2d2d2d) 1;
   }
 
   .footer-haut {
-    @apply grid grid-cols-1 justify-items-center gap-8 sm:grid-cols-2 sm:items-start sm:justify-items-stretch sm:border-b-2 sm:border-vert sm:pb-[1.8rem] lg:grid-cols-[2fr_1fr_1.5fr_auto];
+    @apply grid grid-cols-1 justify-items-center gap-8 sm:grid-cols-2 sm:items-start sm:justify-items-stretch sm:border-b-2 sm:border-black sm:pb-[1.8rem] lg:grid-cols-[2fr_1fr_1.5fr_auto];
   }
 
   .footer-logo {
@@ -467,7 +492,7 @@
   }
 
   .footer a {
-    @apply hover:text-vert;
+    @apply hover:text-white;
   }
 
   .footer address {
