@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="120" viewBox="0 0 1440 120" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="points" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="120" fill="url(#points)"/>
+  <g font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="13" fill="#ffffff" fill-opacity="0.07">
+    <text x="190" y="22">const progression = apprendre(codeo);</text>
+    <text x="420" y="58">&lt;projet langage="python" /&gt;</text>
+    <text x="250" y="100">if (curiosite) { return competences++; }</text>
+    <text x="700" y="30">def former(ia): return ia.entrainer()</text>
+    <text x="640" y="112">01000011 01001111 01000100</text>
+    <text x="900" y="76">echo "Bienvenue" | ./codeo.sh</text>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1">
+    <path d="M1130 20 L1200 55 L1270 25 L1340 60 L1410 30"/>
+    <path d="M1130 20 L1200 95 L1270 25"/>
+    <path d="M1200 55 L1270 95 L1340 60 L1410 100"/>
+    <path d="M1200 95 L1270 95 L1340 20 L1410 30"/>
+    <path d="M1270 25 L1340 20"/>
+  </g>
+  <g fill="#ffffff" fill-opacity="0.35">
+    <circle cx="1130" cy="20" r="3"/><circle cx="1200" cy="55" r="3"/><circle cx="1200" cy="95" r="3"/>
+    <circle cx="1270" cy="25" r="3"/><circle cx="1270" cy="95" r="3"/><circle cx="1340" cy="20" r="3"/>
+    <circle cx="1340" cy="60" r="3"/><circle cx="1410" cy="30" r="3"/><circle cx="1410" cy="100" r="3"/>
+  </g>
+</svg>
