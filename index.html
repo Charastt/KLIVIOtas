@@ -7,248 +7,556 @@
     <title>Codeo - Apprendre les langages de programmation</title>
     <meta name="description"
         content="Codeo, la plateforme pour apprendre les langages de programmation par la pratique : C, C++, PHP, Node.js, Python, Java, Rust, C# et les assistants IA pour coder.">
-    <link rel="preconnect" href="https://googleapis.com">
-    <link rel="preconnect" href="https://gstatic.com" crossorigin>
-    <link
-        href="https://googleapis.com"
-        rel="stylesheet">
-    <link rel="stylesheet" href="https://cloudflare.com">
+    <meta name="theme-color" content="#0a0a0a">
+    <link rel="icon" type="image/png" href="images/logo-codeo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&amp;family=Montserrat:wght@400;500;600;700;800&amp;display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="output.css">
 </head>
 
 <body class="font-['Montserrat',sans-serif] text-[#131c2e] [line-height:normal]">
 
-    <header class="relative flex min-h-[4.2rem] items-center justify-between gap-8 border-b-4 [border-image:linear-gradient(90deg,#ffffff,#8a8a8a_55%,#2a2a2a)_1] bg-[#0a0a0a] bg-[url('images/header-tech.svg'),linear-gradient(90deg,#000000_0%,#111111_55%,#1c1c1c_100%)] bg-[length:1440px_120px,100%_100%] bg-[position:right_center,center] bg-no-repeat px-[1.3rem] min-[601px]:px-[5.8vw] py-3 text-white shadow-[0_4px_24px_rgba(0,0,0,0.5)]">
-        <a href="#" class="flex shrink-0 items-center gap-2 font-['JetBrains_Mono',ui-monospace,monospace] text-[1.15rem] font-bold text-white focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-black" aria-label="Codeo - Accueil">
-            <img src="images/logo-codeo.png" alt="" width="160" height="160" class="h-[1.9rem] w-auto object-contain">
-            <span aria-hidden="true">codeo<span class="animate-pulse text-white/70">_</span></span>
+    <header class="relative flex min-h-[4.2rem] items-center justify-between gap-8 border-b-4
+            [border-image:linear-gradient(90deg,#ffffff,#8a8a8a_55%,#2a2a2a)_1] bg-[#0a0a0a]
+            bg-[url('images/header-tech.svg'),linear-gradient(90deg,#000000_0%,#111111_55%,#1c1c1c_100%)]
+            bg-[length:1440px_120px,100%_100%] bg-[position:right_center,center] bg-no-repeat px-[1.3rem]
+            min-[601px]:px-[5.8vw] py-3 text-white shadow-[0_4px_24px_rgba(0,0,0,0.5)]">
+        <a href="#" aria-label="Codeo - Accueil" class="flex shrink-0 items-center gap-2 font-['JetBrains_Mono',ui-monospace,monospace]
+                text-[1.15rem] font-bold text-white no-underline focus-visible:outline focus-visible:outline-[3px]
+                focus-visible:outline-offset-[3px] focus-visible:outline-white">
+            <img src="images/logo-codeo.png" alt="" width="160" height="160" class="h-[1.9rem] w-auto">
+            <span aria-hidden="true">code<span class="text-white/70">o</span></span>
         </a>
 
-        <nav class="hidden shrink-0 min-[901px]:block" aria-label="Navigation principale">
-            <a href="#langages" class="font-['JetBrains_Mono',ui-monospace,monospace] font-medium text-white/80 no-underline transition-colors hover:text-white hover:underline hover:decoration-white hover:underline-offset-8 text-[0.8rem] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-black"><span class="text-white/50" aria-hidden="true">~/</span>projets</a>
+        <nav aria-label="Navigation principale" class="hidden shrink-0 min-[901px]:block">
+            <a href="#langages" class="text-[0.8rem] font-['JetBrains_Mono',ui-monospace,monospace] font-medium
+                    text-white/80 no-underline transition-colors hover:text-white hover:underline
+                    hover:underline-offset-8 focus-visible:outline focus-visible:outline-[3px]
+                    focus-visible:outline-offset-[3px] focus-visible:outline-white">
+                <span class="text-white/50" aria-hidden="true">~/</span>langages
+            </a>
         </nav>
 
-        <div class="hidden max-w-[25rem] flex-1 min-[901px]:block" role="search">
-            <form action="#" method="get" class="flex items-center rounded-md border border-white/30 bg-black/60 py-1 pl-3 pr-1 transition-colors before:mr-2 before:font-['JetBrains_Mono',ui-monospace,monospace] before:text-[0.8rem] before:font-bold before:text-white before:content-['$'] focus-within:border-white focus-within:shadow-[0_0_12px_rgba(255,255,255,0.2)]">
-                <label for="champ-recherche" class="sr-only">Rechercher un projet</label>
-                <input id="champ-recherche" name="q" type="search" placeholder="grep projet" class="min-w-0 flex-1 bg-transparent py-1 font-['JetBrains_Mono',ui-monospace,monospace] text-[0.8rem] text-white caret-white placeholder:text-white/50 focus:outline-none">
-                <button type="submit" class="flex h-7 w-7 shrink-0 items-center justify-center rounded bg-white text-[0.75rem] text-[#0a0a0a] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-black" aria-label="Lancer la recherche">
+        <div role="search" class="hidden max-w-[25rem] flex-1 min-[901px]:block">
+            <form action="#" method="get" class="group flex w-full items-center rounded-full border border-dashed border-white/40
+                    bg-white/5 py-1 pl-3.5 pr-1 shadow-inner backdrop-blur-md transition-all duration-300
+                    before:mr-2 before:font-['JetBrains_Mono',ui-monospace,monospace] before:text-[0.8rem]
+                    before:font-bold before:text-white before:content-['$'] focus-within:border-solid
+                    focus-within:border-white focus-within:bg-white/10
+                    focus-within:shadow-[0_0_15px_rgba(255,255,255,0.12)] hover:border-white/70">
+                <label for="champ-recherche" class="sr-only">Rechercher un langage</label>
+               <input id="champ-recherche" name="q" type="search" placeholder="grep langage..."
+                     class="min-w-0 flex-1 appearance-none border-0 bg-transparent py-1 pr-2
+                     font-['JetBrains_Mono',ui-monospace,monospace] text-[0.8rem] text-white
+                      caret-white placeholder:text-white/40 focus:outline-none">
+
+                <button type="submit" aria-label="Lancer la recherche" class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-white text-[0.75rem]
+                        text-[#0a0a0a] shadow-sm transition-all duration-200 hover:scale-105 hover:bg-slate-200
+                        active:scale-95 focus-visible:outline focus-visible:outline-[3px]
+                        focus-visible:outline-offset-[2px] focus-visible:outline-white">
                     <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
                 </button>
             </form>
         </div>
 
-        <div class="hidden shrink-0 gap-4 min-[901px]:flex">
-            <a href="#" class="inline-block rounded-md border border-white/70 bg-transparent px-[1.3rem] py-[0.6rem] text-center font-['JetBrains_Mono',ui-monospace,monospace] font-medium text-white no-underline transition-colors hover:bg-white hover:text-[#0a0a0a] text-[0.8rem] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-black"><span class="text-white/50" aria-hidden="true">./</span>connexion</a>
-            <a href="#" class="group inline-block rounded-md border border-white bg-white px-[1.3rem] py-[0.6rem] text-center font-['JetBrains_Mono',ui-monospace,monospace] font-bold text-[#0a0a0a] no-underline shadow-[0_0_14px_rgba(255,255,255,0.25)] transition-colors hover:bg-transparent hover:text-white text-[0.8rem] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-black"><span class="text-[#0a0a0a]/50 group-hover:text-white/50" aria-hidden="true">sudo </span>inscription</a>
+        <div class="hidden shrink-0 gap-3 min-[901px]:flex">
+            <a href="#" class="group inline-block rounded-full border border-dashed border-white/60 px-[1.25rem]
+                    py-[0.55rem] text-center font-['JetBrains_Mono',ui-monospace,monospace] text-[0.8rem]
+                    font-medium text-white no-underline transition-all hover:border-solid hover:bg-white
+                    hover:text-[#0a0a0a] focus-visible:outline focus-visible:outline-[3px]
+                    focus-visible:outline-offset-[3px] focus-visible:outline-white">
+                <span class="text-white/50 group-hover:text-[#0a0a0a]/50" aria-hidden="true">./</span>connexion
+            </a>
+            <a href="#" class="group inline-block rounded-full border border-white bg-white px-[1.25rem]
+                    py-[0.55rem] text-center font-['JetBrains_Mono',ui-monospace,monospace] text-[0.8rem]
+                    font-bold text-[#0a0a0a] no-underline shadow-[0_0_14px_rgba(255,255,255,0.2)]
+                    transition-all hover:bg-transparent hover:text-white focus-visible:outline
+                    focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-white">
+                <span aria-hidden="true" class="text-[#0a0a0a]/50 group-hover:text-white/50">./</span>inscription
+            </a>
         </div>
 
-        <details class="min-[901px]:hidden">
-            <summary class="flex cursor-pointer list-none rounded-md border border-white/40 [&::-webkit-details-marker]:hidden p-[0.4rem] text-[1.3rem] text-white focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-black" aria-label="Ouvrir le menu">
-                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        <details class="group min-[901px]:hidden">
+            <summary aria-label="Ouvrir le menu" class="flex cursor-pointer list-none rounded-lg border border-dashed border-white/50 p-[0.45rem]
+                    text-[1.3rem] text-white transition-colors hover:border-solid hover:border-white
+                    [&::-webkit-details-marker]:hidden focus-visible:outline focus-visible:outline-[3px]
+                    focus-visible:outline-offset-[3px] focus-visible:outline-white">
+                <i class="fa-solid fa-bars group-open:hidden" aria-hidden="true"></i>
+                <i class="fa-solid fa-xmark hidden group-open:inline" aria-hidden="true"></i>
             </summary>
-            <div class="absolute inset-x-0 top-[calc(100%+4px)] z-10 flex flex-col gap-4 border-b-4 [border-image:linear-gradient(90deg,#ffffff,#8a8a8a_55%,#2a2a2a)_1] bg-[#0a0a0a] bg-[url('images/header-tech.svg'),linear-gradient(90deg,#000000_0%,#111111_55%,#1c1c1c_100%)] bg-[length:1440px_120px,100%_100%] bg-[position:right_top,center] px-[1.3rem] min-[601px]:px-[5.8vw] pb-6 pt-[1.2rem] [background-repeat:repeat-y,no-repeat]">
-                <a href="#langages" class="font-['JetBrains_Mono',ui-monospace,monospace] font-medium text-white/80 no-underline transition-colors hover:text-white hover:underline hover:decoration-white hover:underline-offset-8 text-base focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-black"><span class="text-white/50" aria-hidden="true">~/</span>projets</a>
-                <form action="#" method="get" class="flex items-center rounded-md border border-white/30 bg-black/60 py-1 pl-3 pr-1 transition-colors before:mr-2 before:font-['JetBrains_Mono',ui-monospace,monospace] before:text-[0.8rem] before:font-bold before:text-white before:content-['$'] focus-within:border-white focus-within:shadow-[0_0_12px_rgba(255,255,255,0.2)]">
-                    <label for="champ-recherche-mobile" class="sr-only">Rechercher un projet</label>
-                    <input id="champ-recherche-mobile" name="q" type="search" placeholder="grep projet" class="min-w-0 flex-1 bg-transparent py-1 font-['JetBrains_Mono',ui-monospace,monospace] text-[0.8rem] text-white caret-white placeholder:text-white/50 focus:outline-none">
-                    <button type="submit" class="flex h-7 w-7 shrink-0 items-center justify-center rounded bg-white text-[0.75rem] text-[#0a0a0a] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-black" aria-label="Lancer la recherche">
+            <div class="absolute inset-x-0 top-[calc(100%+4px)] z-10 flex flex-col gap-4 border-b-4
+                    [border-image:linear-gradient(90deg,#ffffff,#8a8a8a_55%,#2a2a2a)_1] bg-[#0a0a0a]
+                    bg-[url('images/header-tech.svg'),linear-gradient(90deg,#000000_0%,#111111_55%,#1c1c1c_100%)]
+                    bg-[length:1440px_120px,100%_100%] bg-[position:right_top,center]
+                    [background-repeat:repeat-y,no-repeat] px-[1.3rem] min-[601px]:px-[5.8vw] pb-6
+                    pt-[1.2rem] shadow-2xl">
+                <a href="#langages" class="py-1 font-['JetBrains_Mono',ui-monospace,monospace] text-base font-medium
+                        text-white/80 no-underline transition-colors hover:text-white hover:underline
+                        hover:underline-offset-8 focus-visible:outline focus-visible:outline-[3px]
+                        focus-visible:outline-offset-[3px] focus-visible:outline-white">
+                    <span class="text-white/50" aria-hidden="true">~/</span>langages
+                </a>
+
+                <form action="#" method="get" class="group flex w-full items-center rounded-full border border-dashed border-white/40
+                        bg-white/5 py-1.5 pl-3.5 pr-1.5 shadow-inner backdrop-blur-md transition-all duration-300
+                        before:mr-2 before:font-['JetBrains_Mono',ui-monospace,monospace] before:text-[0.8rem]
+                        before:font-bold before:text-black before:content-['$'] focus-within:border-solid
+                        focus-within:border-white focus-within:bg-white/10
+                        focus-within:shadow-[0_0_15px_rgba(255,255,255,0.12)] hover:border-white/70">
+                    <label for="champ-recherche-mobile" class="sr-only">Rechercher un langage</label>
+                    <input id="champ-recherche-mobile" name="q" type="search" placeholder="grep langage..." class="min-w-0 flex-1 bg-transparent py-1 pr-2 font-['JetBrains_Mono',ui-monospace,monospace]
+                            text-[0.8rem] text-white caret-black placeholder:text-white/40 focus:outline-none">
+                    <button type="submit" aria-label="Lancer la recherche" class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-white text-[0.75rem]
+                            text-[#0a0a0a] shadow-sm transition-all duration-200 hover:scale-105 hover:bg-slate-200
+                            active:scale-95 focus-visible:outline focus-visible:outline-[3px]
+                            focus-visible:outline-offset-[2px] focus-visible:outline-white">
                         <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
                     </button>
                 </form>
-                <a href="#" class="inline-block rounded-md border border-white/70 bg-transparent px-[1.3rem] py-[0.6rem] text-center font-['JetBrains_Mono',ui-monospace,monospace] font-medium text-white no-underline transition-colors hover:bg-white hover:text-[#0a0a0a] text-[0.95rem] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-black"><span class="text-white/50" aria-hidden="true">./</span>connexion</a>
-                <a href="#" class="group inline-block rounded-md border border-white bg-white px-[1.3rem] py-[0.6rem] text-center font-['JetBrains_Mono',ui-monospace,monospace] font-bold text-[#0a0a0a] no-underline shadow-[0_0_14px_rgba(255,255,255,0.25)] transition-colors hover:bg-transparent hover:text-white text-[0.95rem] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-black"><span class="text-[#0a0a0a]/50 group-hover:text-white/50" aria-hidden="true">sudo </span>inscription</a>
+
+                <div class="mt-1 grid grid-cols-1 gap-3 min-[480px]:grid-cols-2">
+                    <a href="#" class="group inline-block rounded-full border border-dashed border-white/60 px-[1.3rem]
+                            py-[0.65rem] text-center font-['JetBrains_Mono',ui-monospace,monospace] text-[0.9rem]
+                            font-medium text-white no-underline transition-all hover:border-solid hover:bg-white
+                            hover:text-[#0a0a0a] focus-visible:outline focus-visible:outline-[3px]
+                            focus-visible:outline-offset-[3px] focus-visible:outline-white">
+                        <span class="text-white/50 group-hover:text-[#0a0a0a]/50" aria-hidden="true">./</span>connexion
+                    </a>
+                    <a href="#"
+                        class="group inline-block rounded-full border border-white bg-white px-[1.3rem]
+                            py-[0.65rem] text-center font-['JetBrains_Mono',ui-monospace,monospace] text-[0.9rem]
+                            font-bold text-[#0a0a0a] no-underline shadow-[0_0_14px_rgba(255,255,255,0.2)]
+                            transition-all hover:bg-transparent hover:text-white focus-visible:outline
+                            focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-white">
+                        <span aria-hidden="true"
+                            class="text-[#0a0a0a]/50 group-hover:text-white/50">./</span>inscription
+                    </a>
+                </div>
             </div>
         </details>
     </header>
 
+
     <main>
-        <section class="flex items-center justify-center bg-[linear-gradient(90deg,rgba(255,255,255,0.85)_0%,rgba(220,224,230,0.75)_100%),url('images/bg-header.png')] bg-cover bg-center bg-no-repeat px-6 pb-[1.8rem] pt-10 text-center min-[601px]:pb-10 min-[901px]:min-h-[23.5rem] min-[901px]:px-[5.8vw] min-[901px]:py-12" aria-labelledby="hero-titre">
+        <section aria-labelledby="hero-titre" class="flex items-center justify-center
+                bg-[linear-gradient(90deg,rgba(255,255,255,0.85)_0%,rgba(220,224,230,0.75)_100%),url('images/bg-header.png')]
+                bg-cover bg-center px-6 py-14 text-center min-[901px]:min-h-[26rem] min-[901px]:px-[5.8vw]">
             <div class="max-w-[55rem]">
-                <h1 id="hero-titre" class="text-[1.65rem] font-extrabold uppercase leading-[1.2] min-[601px]:text-[1.6rem] min-[901px]:text-[clamp(1.6rem,3vw,2.6rem)]">Codeo, apprenez à coder projet par projet</h1>
-                <p class="mb-[1.4rem] mt-[1.2rem] text-base font-medium uppercase min-[601px]:mt-[0.6rem] min-[901px]:text-[clamp(1rem,1.3vw,1.1rem)]">Les langages et les outils essentiels pour progresser en développement</p>
-                <a href="#langages" class="inline-flex items-center gap-3 self-center rounded-lg border-2 border-transparent bg-white px-6 py-3.5 mt-10 text-center font-['Montserrat',sans-serif] text-[0.8rem] font-semibold text-[#131c2e] no-underline shadow-md transition-all duration-300 ease-out hover:-translate-y-1 hover:border-black hover:opacity-85 hover:shadow-[0_10px_25px_-5px_rgba(0,0,0,0.25)] active:translate-y-0 active:scale-95 min-[601px]:mt-12 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-black">En savoir plus</a>
+                <h1 id="hero-titre" class="text-[1.65rem] font-extrabold uppercase leading-[1.2]
+                        min-[901px]:text-[clamp(1.6rem,3vw,2.6rem)]">
+                    Codeo, apprenez à coder projet par projet
+                </h1>
+                <p class="mb-8 mt-4 text-base font-medium uppercase
+                        min-[901px]:text-[clamp(1rem,1.3vw,1.1rem)]">
+                    Les langages et les outils essentiels pour progresser en développement
+                </p>
+                <a href="#langages" class="inline-block self-center rounded-full bg-[#131c2e] px-6 py-3 text-[0.85rem]
+                        font-semibold text-white shadow-md transition hover:-translate-y-0.5 hover:shadow-lg
+                        focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px]
+                        focus-visible:outline-black">Découvrir les langages</a>
+            </div>
+        </section>
+        <section id="langages" aria-labelledby="populaires-titre" class="flex flex-col bg-gradient-to-br from-[#0a0a0a] via-[#131c2e] to-[#1c1c1c] px-[1.3rem]
+        min-[601px]:px-[5.8vw] py-12 min-[601px]:py-16 text-white">
+            <h2 id="populaires-titre" class="mb-10 text-center text-[1.6rem] font-extrabold text-white
+            min-[601px]:text-[1.8rem] after:mx-auto after:mt-3 after:block after:h-1 after:w-14
+            after:rounded-full after:bg-white min-[601px]:text-left min-[601px]:after:mx-0">
+                Les langages populaires
+            </h2>
+            <div class="mx-auto grid w-full max-w-[70rem] grid-cols-1 justify-items-center gap-8
+            min-[601px]:grid-cols-2 min-[1101px]:grid-cols-4">
+                <article class="group flex w-full max-w-[15.5rem] flex-col rounded-2xl border-2 border-dashed
+                border-white/50 bg-white/5 p-4 shadow-lg backdrop-blur-sm transition-all duration-300
+                hover:-translate-y-1.5 hover:border-solid hover:border-white hover:bg-white/10
+                hover:shadow-[0_12px_30px_rgba(255,255,255,0.08)]">
+                    <div class="flex h-32 items-center justify-center overflow-hidden rounded-xl border border-dashed
+                    border-white/30 bg-white/5 transition-colors duration-300 group-hover:border-white/70">
+                        <img src="images/c.png" alt="Logo du langage C" width="400" height="400" loading="lazy" class="h-24 w-24 rounded-lg object-contain transition-transform duration-300
+                        group-hover:scale-110">
+                    </div>
+                    <h3 class="mt-3.5 text-base font-bold text-white">C</h3>
+                    <p class="mt-1 text-xs leading-relaxed text-slate-300">
+                        Les bases de la programmation : variables, mémoire et pointeurs.
+                    </p>
+                </article>
+                <article class="group flex w-full max-w-[15.5rem] flex-col rounded-2xl border-2 border-dashed
+                border-white/50 bg-white/5 p-4 shadow-lg backdrop-blur-sm transition-all duration-300
+                hover:-translate-y-1.5 hover:border-solid hover:border-white hover:bg-white/10
+                hover:shadow-[0_12px_30px_rgba(255,255,255,0.08)]">
+                    <div class="flex h-32 items-center justify-center overflow-hidden rounded-xl border border-dashed
+                    border-white/30 bg-white/5 transition-colors duration-300 group-hover:border-white/70">
+                        <img src="images/cpp.png" alt="Logo du langage C++" width="400" height="400" loading="lazy"
+                            class="h-24 w-24 rounded-lg object-contain transition-transform duration-300
+                        group-hover:scale-110">
+                    </div>
+                    <h3 class="mt-3.5 text-base font-bold text-white">C++</h3>
+                    <p class="mt-1 text-xs leading-relaxed text-slate-300">
+                        La programmation orientée objet pour les jeux et les logiciels.
+                    </p>
+                </article>
+                <article class="group flex w-full max-w-[15.5rem] flex-col rounded-2xl border-2 border-dashed
+                border-white/50 bg-white/5 p-4 shadow-lg backdrop-blur-sm transition-all duration-300
+                hover:-translate-y-1.5 hover:border-solid hover:border-white hover:bg-white/10
+                hover:shadow-[0_12px_30px_rgba(255,255,255,0.08)]">
+                    <div class="flex h-32 items-center justify-center overflow-hidden rounded-xl border border-dashed
+                    border-white/30 bg-white/5 transition-colors duration-300 group-hover:border-white/70">
+                        <img src="images/php.png" alt="Logo du langage PHP" width="400" height="400" loading="lazy"
+                            class="h-24 w-24 rounded-lg object-contain transition-transform duration-300
+                        group-hover:scale-110">
+                    </div>
+                    <h3 class="mt-3.5 text-base font-bold text-white">PHP</h3>
+                    <p class="mt-1 text-xs leading-relaxed text-slate-300">
+                        Des sites dynamiques et des API côté serveur.
+                    </p>
+                </article>
+                <article class="group flex w-full max-w-[15.5rem] flex-col rounded-2xl border-2 border-dashed
+                border-white/50 bg-white/5 p-4 shadow-lg backdrop-blur-sm transition-all duration-300
+                hover:-translate-y-1.5 hover:border-solid hover:border-white hover:bg-white/10
+                hover:shadow-[0_12px_30px_rgba(255,255,255,0.08)]">
+                    <div class="flex h-32 items-center justify-center overflow-hidden rounded-xl border border-dashed
+                    border-white/30 bg-white/5 transition-colors duration-300 group-hover:border-white/70">
+                        <img src="images/nodejs.png" alt="Logo du langage Node.js" width="400" height="400"
+                            loading="lazy" class="h-24 w-24 rounded-lg object-contain transition-transform duration-300
+                        group-hover:scale-110">
+                    </div>
+                    <h3 class="mt-3.5 text-base font-bold text-white">Node.js</h3>
+                    <p class="mt-1 text-xs leading-relaxed text-slate-300">
+                        Du JavaScript côté serveur pour des applications rapides.
+                    </p>
+                </article>
+            </div>
+            <a href="#langages" class="mt-10 inline-block self-center rounded-full border border-white/30 bg-white px-6
+            py-3 text-[0.85rem] font-semibold text-[#131c2e] shadow-md transition hover:-translate-y-0.5
+            hover:bg-slate-100 hover:shadow-lg focus-visible:outline focus-visible:outline-[3px]
+            focus-visible:outline-offset-[3px] focus-visible:outline-white">Voir plus de langages</a>
+        </section>
+
+        <section id="decouvrir" aria-labelledby="decouvrir-titre"
+            class="flex flex-col bg-slate-100 px-[1.3rem] min-[601px]:px-[5.8vw] py-12 min-[601px]:py-16">
+            <h2 id="decouvrir-titre" class="mb-10 text-center text-[1.6rem] font-extrabold text-[#131c2e]
+            min-[601px]:text-[1.8rem] after:mx-auto after:mt-3 after:block after:h-1 after:w-14
+            after:rounded-full after:bg-[#131c2e] min-[601px]:text-left min-[601px]:after:mx-0">
+                Les langages à découvrir
+            </h2>
+            <div class="mx-auto grid w-full max-w-[70rem] grid-cols-1 justify-items-center gap-8
+            min-[601px]:grid-cols-2 min-[1101px]:grid-cols-4">
+                <article class="group flex w-full max-w-[15.5rem] flex-col rounded-2xl border-2 border-dashed
+                border-[#0a0a0a]/50 bg-slate-100 p-4 shadow-sm transition-all duration-300 hover:-translate-y-1.5
+                hover:border-solid hover:border-[#0a0a0a] hover:shadow-xl">
+                    <div class="flex h-32 items-center justify-center overflow-hidden rounded-xl border border-dashed
+                    border-[#0a0a0a]/25 bg-slate-50 transition-colors duration-300
+                    group-hover:border-[#0a0a0a]/60">
+                        <img src="images/python.png" alt="Logo du langage Python" width="400" height="400"
+                            loading="lazy" class="h-24 w-24 rounded-lg object-contain transition-transform duration-300
+                        group-hover:scale-110">
+                    </div>
+                    <h3 class="mt-3.5 text-base font-bold text-[#131c2e]">Python</h3>
+                    <p class="mt-1 text-xs leading-relaxed text-slate-600">
+                        Le langage idéal pour débuter, la data et l’IA.
+                    </p>
+                </article>
+                <article class="group flex w-full max-w-[15.5rem] flex-col rounded-2xl border-2 border-dashed
+                border-[#0a0a0a]/50 bg-white p-4 shadow-sm transition-all duration-300 hover:-translate-y-1.5
+                hover:border-solid hover:border-[#0a0a0a] hover:shadow-xl">
+                    <div class="flex h-32 items-center justify-center overflow-hidden rounded-xl border border-dashed
+                    border-[#0a0a0a]/25 bg-slate-50 transition-colors duration-300
+                    group-hover:border-[#0a0a0a]/60">
+                        <img src="images/java.png" alt="Logo du langage Java" width="400" height="400" loading="lazy"
+                            class="h-24 w-24 rounded-lg object-contain transition-transform duration-300
+                        group-hover:scale-110">
+                    </div>
+                    <h3 class="mt-3.5 text-base font-bold text-[#131c2e]">Java</h3>
+                    <p class="mt-1 text-xs leading-relaxed text-slate-600">
+                        Des applications robustes, Android et logiciels d’entreprise.
+                    </p>
+                </article>
+                <article class="group flex w-full max-w-[15.5rem] flex-col rounded-2xl border-2 border-dashed
+                border-[#0a0a0a]/50 bg-white p-4 shadow-sm transition-all duration-300 hover:-translate-y-1.5
+                hover:border-solid hover:border-[#0a0a0a] hover:shadow-xl">
+                    <div class="flex h-32 items-center justify-center overflow-hidden rounded-xl border border-dashed
+                    border-[#0a0a0a]/25 bg-slate-50 transition-colors duration-300
+                    group-hover:border-[#0a0a0a]/60">
+                        <img src="images/rust.png" alt="Logo du langage Rust" width="400" height="400" loading="lazy"
+                            class="h-24 w-24 rounded-lg object-contain transition-transform duration-300
+                        group-hover:scale-110">
+                    </div>
+                    <h3 class="mt-3.5 text-base font-bold text-[#131c2e]">Rust</h3>
+                    <p class="mt-1 text-xs leading-relaxed text-slate-600">
+                        La sécurité de la mémoire et la vitesse pour les projets système.
+                    </p>
+                </article>
+                <article class="group flex w-full max-w-[15.5rem] flex-col rounded-2xl border-2 border-dashed
+                border-[#0a0a0a]/50 bg-white p-4 shadow-sm transition-all duration-300 hover:-translate-y-1.5
+                hover:border-solid hover:border-[#0a0a0a] hover:shadow-xl">
+                    <div class="flex h-32 items-center justify-center overflow-hidden rounded-xl border border-dashed
+                    border-[#0a0a0a]/25 bg-slate-50 transition-colors duration-300
+                    group-hover:border-[#0a0a0a]/60">
+                        <img src="images/csharp.png" alt="Logo du langage C#" width="400" height="400" loading="lazy"
+                            class="h-24 w-24 rounded-lg object-contain transition-transform duration-300
+                        group-hover:scale-110">
+                    </div>
+                    <h3 class="mt-3.5 text-base font-bold text-[#131c2e]">C#</h3>
+                    <p class="mt-1 text-xs leading-relaxed text-slate-600">
+                        Des jeux avec Unity et des applications .NET.
+                    </p>
+                </article>
+            </div>
+            <a href="#decouvrir" class="mt-10 inline-block self-center rounded-full bg-[#131c2e] px-6 py-3 text-[0.85rem]
+            font-semibold text-white shadow-md transition hover:-translate-y-0.5 hover:shadow-lg
+            focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px]
+            focus-visible:outline-black">Voir tous les langages</a>
+        </section>
+
+        <section id="ia" aria-labelledby="ia-titre" class="bg-gradient-to-br from-[#0a0a0a] via-[#131c2e] to-[#1c1c1c] px-[1.3rem] min-[601px]:px-[5.8vw]
+        py-12 min-[601px]:py-16 text-white">
+            <h2 id="ia-titre" class="uppercase mb-10 text-center text-[1.6rem] font-extrabold text-white
+            min-[601px]:text-[1.8rem] after:mx-auto after:mt-3 after:block after:h-1 after:w-14
+            after:rounded-full after:bg-white">Les assistants IA pour coder</h2>
+            <div class="mx-auto grid max-w-[72rem] grid-cols-1 gap-6 min-[901px]:grid-cols-2">
+                <article class="group flex flex-col items-center gap-4 rounded-2xl border-2 border-dashed
+                border-white/50 bg-white/5 p-6 text-center shadow-lg backdrop-blur-sm transition-all
+                duration-300 hover:-translate-y-1.5 hover:border-solid hover:border-white
+                hover:bg-white/10 hover:shadow-[0_12px_30px_rgba(255,255,255,0.08)] min-[601px]:flex-row
+                min-[601px]:items-start min-[601px]:text-left">
+                    <img src="images/claude.png" alt="Logo de Claude" width="240" height="240" loading="lazy" class="h-20 w-20 shrink-0 rounded-full border-2 border-dashed border-white/60 object-cover
+                    shadow-md transition-transform duration-300 group-hover:scale-105
+                    group-hover:border-white">
+                    <div>
+                        <h3 class="text-lg font-bold text-white">Claude</h3>
+                        <p class="mt-2 text-sm leading-relaxed text-slate-300">
+                            Claude explique le code ligne par ligne, aide à trouver et corriger les erreurs et
+                            accompagne la création de projets complets. Un bon allié pour comprendre ce que
+                            l’on écrit plutôt que de simplement copier une solution.
+                        </p>
+                    </div>
+                </article>
+                <article class="group flex flex-col items-center gap-4 rounded-2xl border-2 border-dashed
+                border-white/50 bg-white/5 p-6 text-center shadow-lg backdrop-blur-sm transition-all
+                duration-300 hover:-translate-y-1.5 hover:border-solid hover:border-white
+                hover:bg-white/10 hover:shadow-[0_12px_30px_rgba(255,255,255,0.08)] min-[601px]:flex-row
+                min-[601px]:items-start min-[601px]:text-left">
+                    <img src="images/chatgpt.png" alt="Logo de ChatGPT" width="240" height="240" loading="lazy" class="h-20 w-20 shrink-0 rounded-full border-2 border-dashed border-white/60 object-cover
+                    shadow-md transition-transform duration-300 group-hover:scale-105
+                    group-hover:border-white">
+                    <div>
+                        <h3 class="text-lg font-bold text-white">ChatGPT</h3>
+                        <p class="mt-2 text-sm leading-relaxed text-slate-300">
+                            ChatGPT génère des exemples, répond aux questions sur les langages et aide à
+                            déboguer rapidement. Pratique pour apprendre en posant ses questions et pour
+                            tester plusieurs façons de résoudre un problème.
+                        </p>
+                    </div>
+                </article>
             </div>
         </section>
 
-        <section id="langages" class="flex flex-col bg-[linear-gradient(90deg,#ffffff_50%,#f4f4f4_50%)] px-[1.3rem] min-[601px]:px-[5.8vw] pb-10 pt-8 min-[601px]:py-14" aria-labelledby="populaires-titre">
-            <h2 id="populaires-titre" class="mb-10 text-center text-[1.6rem] font-extrabold min-[601px]:text-[1.8rem] min-[601px]:text-left">Les langages populaires</h2>
-            <div class="grid grid-cols-1 justify-items-center gap-10 min-[601px]:grid-cols-2 min-[601px]:justify-items-stretch min-[601px]:gap-12 min-[1101px]:grid-cols-4">
-                <article class="w-full max-w-[16rem] min-[601px]:max-w-none">
-                    <div class="relative overflow-hidden rounded-xl border-4 border-current border-x-slate-700 shadow-lg">
-                        <img src="images/img-course2.png" alt="Logo du langage C" width="305" height="206" class="aspect-[305/206] w-full object-cover">
-                    </div>
-                    <h3 class="mb-[0.3rem] mt-[1.3rem] text-[1.1rem] font-bold">Langage C</h3>
-                    <p class="my-[0.3rem] text-[0.8rem]">Les bases de la programmation : variables, mémoire et pointeurs</p>
-                </article>
-                <article class="w-full max-w-[16rem] min-[601px]:max-w-none">
-                    <div class="relative overflow-hidden rounded-xl border-4 border-current border-x-slate-700 shadow-lg">
-                        <img src="images/img-course1.png" alt="Logo du langage C++" width="305" height="206" class="aspect-[305/206] w-full object-cover">
-                    </div>
-                    <h3 class="mb-[0.3rem] mt-[1.3rem] text-[1.1rem] font-bold">C++</h3>
-                    <p class="my-[0.3rem] text-[0.8rem]">La programmation orientée objet pour les jeux et les logiciels</p>
-                </article>
-                <article class="w-full max-w-[16rem] min-[601px]:max-w-none">
-                    <div class="relative overflow-hidden rounded-xl border-4 border-current border-x-slate-700 shadow-lg">
-                        <img src="images/php.jpg" alt="Logo du langage PHP" width="305" height="206" class="aspect-[305/206] w-full object-cover">
-                    </div>
-                    <h3 class="mb-[0.3rem] mt-[1.3rem] text-[1.1rem] font-bold">PHP</h3>
-                    <p class="my-[0.3rem] text-[0.8rem]">Des sites dynamiques et des API côté serveur</p>
-                </article>
-                <article class="w-full max-w-[16rem] min-[601px]:max-w-none">
-                    <div class="relative overflow-hidden rounded-xl border-4 border-current border-x-slate-700 shadow-lg">
-                        <img src="images/node.jpg" alt="Logo de Node.js" width="305" height="206" class="aspect-[305/206] w-full object-cover">
-                    </div>
-                    <h3 class="mb-[0.3rem] mt-[1.3rem] text-[1.1rem] font-bold">Node.js</h3>
-                    <p class="my-[0.3rem] text-[0.8rem]">Du JavaScript côté serveur pour des applications rapides</p>
-                </article>
-            </div>
-            <a href="#langages" class="mt-10 inline-block self-center rounded-full bg-[#131c2e] text-white px-[1.3rem] py-[0.6rem] text-center text-[0.8rem] font-medium no-underline transition-opacity duration-200 hover:opacity-85 min-[601px]:mt-12 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-black">Voir plus de langages</a>
-        </section>
 
-        <section id="decouvrir" class="flex flex-col bg-[linear-gradient(90deg,#ffffff_50%,#f4f4f4_50%)] px-[1.3rem] min-[601px]:px-[5.8vw] pb-10 pt-8 min-[601px]:py-14 text-[#131c2e]" aria-labelledby="recentes-titre">
-            <h2 id="recentes-titre" class="mb-10 text-center text-[1.6rem] font-extrabold min-[601px]:text-[1.8rem] min-[601px]:text-left">Les langages à découvrir</h2>
-            <div class="grid grid-cols-1 justify-items-center gap-10 min-[601px]:grid-cols-2 min-[601px]:justify-items-stretch min-[601px]:gap-12 min-[1101px]:grid-cols-4">
-                <article class="w-full max-w-[16rem] min-[601px]:max-w-none">
-                    <div class="relative overflow-hidden rounded-xl border-4 border-current border-x-slate-700 shadow-lg">
-                        <img src="images/python.jpg" alt="Logo du langage Python" width="305" height="206" class="aspect-[305/206] w-full object-cover">
-                    </div>
-                    <h3 class="mb-[0.3rem] mt-[1.3rem] text-[1.1rem] font-bold">Python</h3>
-                    <p class="my-[0.3rem] text-[0.8rem] text-slate-600">Le langage idéal pour débuter, la data et l’IA</p>
-                </article>
-                <article class="w-full max-w-[16rem] min-[601px]:max-w-none">
-                    <div class="relative overflow-hidden rounded-xl border-4 border-current border-x-slate-700 shadow-lg">
-                        <img src="images/java-coffee-cup-logo.jpg" alt="Logo du langage Java" width="305" height="206" class="aspect-[305/206] w-full object-cover">
-                    </div>
-                    <h3 class="mb-[0.3rem] mt-[1.3rem] text-[1.1rem] font-bold">Java</h3>
-                    <p class="my-[0.3rem] text-[0.8rem] text-slate-600">Des applications robustes, Android et logiciels d’entreprise</p>
-                </article>
-                <article class="w-full max-w-[16rem] min-[601px]:max-w-none">
-                    <div class="relative overflow-hidden rounded-xl border-4 border-current border-x-slate-700 shadow-lg">
-                        <img src="images/vscode.jpg" alt="Logo du langage Rust" width="305" height="206" class="aspect-[305/206] w-full object-cover">
-                    </div>
-                    <h3 class="mb-[0.3rem] mt-[1.3rem] text-[1.1rem] font-bold">Rust</h3>
-                    <p class="my-[0.3rem] text-[0.8rem] text-slate-600">La sécurité de la mémoire et la vitesse pour les projets système</p>
-                </article>
-                <article class="w-full max-w-[16rem] min-[601px]:max-w-none">
-                    <div class="relative overflow-hidden rounded-xl border-4 border-current border-x-slate-700 shadow-lg">
-                        <img src="images/C_Sharp_Logo_2023.jpg" alt="Logo du langage C#" width="305" height="206" class="aspect-[305/206] w-full object-cover">
-                    </div>
-                    <h3 class="mb-[0.3rem] mt-[1.3rem] text-[1.1rem] font-bold">C#</h3>
-                    <p class="my-[0.3rem] text-[0.8rem] text-slate-600">Des jeux avec Unity et des applications .NET</p>
-                </article>
-            </div>
-            <a href="#decouvrir" class="mt-10 inline-block self-center rounded-full bg-[#131c2e] text-white px-[1.3rem] py-[0.6rem] text-center text-[0.8rem] font-medium no-underline transition-opacity duration-200 hover:opacity-85 min-[601px]:mt-12 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-black">Voir plus de langages</a>
-        </section>
-
-        <section id="avis" class="px-[1.3rem] min-[601px]:px-[5.8vw] pb-10 pt-8 min-[601px]:pb-[4.5rem] min-[601px]:pt-14" aria-labelledby="avis-titre">
-            <h2 id="avis-titre" class="mb-10 text-center text-[1.6rem] font-extrabold min-[601px]:text-[1.8rem] uppercase">Les assistants IA pour coder</h2>
-            <div class="mx-auto grid max-w-[72rem] grid-cols-1 gap-10 min-[601px]:grid-cols-2 min-[601px]:gap-12">
-                <article class="flex flex-col items-center text-center min-[601px]:block min-[601px]:text-left">
-                    <img src="images/claude.jpg" alt="Logo de Claude" width="139" height="139" class="aspect-square h-[7.2rem] w-[7.2rem] rounded-full object-cover">
-                    <h3 class="mb-[0.3rem] mt-[0.8rem] text-[1.2rem] font-bold">Claude</h3>
-                    <p class="mt-[0.6rem] text-left text-[0.85rem] leading-[1.9]">Claude explique le code ligne par ligne, aide à trouver et corriger les erreurs
-                        et accompagne la création de projets complets. Un bon allié pour comprendre ce que l’on écrit
-                        plutôt que de simplement copier une solution.</p>
-                </article>
-                <article class="flex flex-col items-center text-center min-[601px]:block min-[601px]:text-left">
-                    <img src="images/cht.jpg" alt="Logo de ChatGPT" width="139" height="139" class="aspect-square h-[7.2rem] w-[7.2rem] rounded-full object-cover">
-                    <h3 class="mb-[0.3rem] mt-[0.8rem] text-[1.2rem] font-bold">ChatGPT</h3>
-                    <p class="mt-[0.6rem] text-left text-[0.85rem] leading-[1.9]">ChatGPT génère des exemples, répond aux questions sur les langages et aide à
-                        déboguer rapidement. Pratique pour apprendre en posant ses questions et pour tester plusieurs
-                        façons de résoudre un problème.</p>
-                </article>
-            </div>
-        </section>
-
-        <section id="avantages" class="grid grid-cols-1 items-center gap-8 bg-[#f4f4f4] px-[1.3rem] min-[601px]:px-[5.8vw] py-10 min-[601px]:py-16 min-[901px]:grid-cols-2 min-[901px]:gap-16" aria-labelledby="avantages-titre">
+        <section id="avantages" aria-labelledby="avantages-titre" class="grid grid-cols-1 items-center gap-10 bg-slate-50 px-[1.3rem] min-[601px]:px-[5.8vw] py-12
+        min-[601px]:py-16 min-[901px]:grid-cols-2 min-[901px]:gap-16">
             <div>
-                <h2 id="avantages-titre" class="mb-10 text-center text-[1.6rem] font-extrabold min-[601px]:text-[1.8rem] min-[601px]:text-left uppercase">Les avantages de Codeo</h2>
-                <ul class="flex flex-col gap-4">
-                    <li class="flex items-start gap-[1.2rem] text-[0.95rem] leading-[1.4] min-[601px]:gap-6 min-[601px]:text-base"><i class="fa-solid fa-arrow-trend-up mt-[0.2rem] w-[1.2rem] shrink-0 text-center text-black" aria-hidden="true"></i>Suivi de sa progression sur chaque langage</li>
-                    <li class="flex items-start gap-[1.2rem] text-[0.95rem] leading-[1.4] min-[601px]:gap-6 min-[601px]:text-base"><i class="fa-regular fa-pen-to-square mt-[0.2rem] w-[1.2rem] shrink-0 text-center text-black" aria-hidden="true"></i>Exercices de code et QCM pour la mise en pratique</li>
-                    <li class="flex items-start gap-[1.2rem] text-[0.95rem] leading-[1.4] min-[601px]:gap-6 min-[601px]:text-base"><i class="fa-solid fa-download mt-[0.2rem] w-[1.2rem] shrink-0 text-center text-black" aria-hidden="true"></i>Projets complets à télécharger et à réutiliser</li>
-                    <li class="flex items-start gap-[1.2rem] text-[0.95rem] leading-[1.4] min-[601px]:gap-6 min-[601px]:text-base"><i class="fa-regular fa-star mt-[0.2rem] w-[1.2rem] shrink-0 text-center text-black" aria-hidden="true"></i>Contenu vérifié par des développeurs</li>
+                <h2 id="avantages-titre" class="uppercase mb-10 text-center text-[1.6rem] font-extrabold text-[#131c2e]
+                min-[601px]:text-[1.8rem] after:mx-auto after:mt-3 after:block after:h-1 after:w-14
+                after:rounded-full after:bg-[#131c2e] min-[601px]:text-left min-[601px]:after:mx-0">
+                    Les avantages de Codeo
+                </h2>
+                <ul class="flex flex-col gap-4 text-[0.95rem] text-[#131c2e] min-[601px]:text-base">
+                    <li class="flex items-center gap-4">
+                        <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full
+                        border-2 border-dashed border-[#0a0a0a]/60 bg-[#131c2e] text-white shadow-sm">
+                            <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+                        </span>
+                        Suivi de sa progression sur chaque langage
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full
+                        border-2 border-dashed border-[#0a0a0a]/60 bg-[#131c2e] text-white shadow-sm">
+                            <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+                        </span>
+                        Exercices de code et QCM pour la mise en pratique
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full
+                        border-2 border-dashed border-[#0a0a0a]/60 bg-[#131c2e] text-white shadow-sm">
+                            <i class="fa-solid fa-file-zipper" aria-hidden="true"></i>
+                        </span>
+                        Projets complets à télécharger et à réutiliser
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full
+                        border-2 border-dashed border-[#0a0a0a]/60 bg-[#131c2e] text-white shadow-sm">
+                            <i class="fa-regular fa-circle-check" aria-hidden="true"></i>
+                        </span>
+                        Contenu vérifié par des développeurs
+                    </li>
                 </ul>
             </div>
-            <div class="overflow-hidden rounded-xl border-4 border-current border-x-slate-700 shadow-lg">
-                <img src="images/programming_on_screen-1100x600.jpg" alt="Écran d’ordinateur affichant des lignes de code" width="606" height="395" class="aspect-[606/395] w-full object-cover" loading="lazy">
+            <div class="rounded-2xl border-2 border-dashed border-[#0a0a0a]/50 bg-white p-2 shadow-xl transition-all
+            duration-300 hover:-translate-y-1 hover:border-solid hover:border-[#0a0a0a]">
+                <img src="images/avantages-code.jpg" alt="Écran d’ordinateur affichant des lignes de code" width="1100"
+                    height="600" loading="lazy" class="aspect-[11/6] w-full rounded-xl object-cover">
             </div>
         </section>
 
-        <section id="partager" class="flex flex-col gap-8 bg-white px-[1.3rem] min-[601px]:px-[5.8vw] py-10 min-[601px]:grid min-[601px]:grid-cols-1 min-[601px]:items-center min-[601px]:py-16 min-[901px]:grid-cols-2 min-[901px]:gap-16" aria-labelledby="formateur-titre">
-            <div class="overflow-hidden rounded-xl border-4 border-current border-x-slate-700 shadow-lg">
-                <img src="images/prodeux.jpg" alt="Mains sur le clavier d’un ordinateur portable affichant du code" width="608" height="407" class="order-1 aspect-[608/407] w-full object-cover min-[601px]:order-none" loading="lazy">
+        <section id="partager" aria-labelledby="partager-titre" class="flex flex-col gap-10 bg-gradient-to-br from-[#0a0a0a] via-[#131c2e] to-[#1c1c1c] px-[1.3rem]
+        min-[601px]:px-[5.8vw] py-12 min-[601px]:py-16 text-white min-[901px]:grid min-[901px]:grid-cols-2
+        min-[901px]:items-center min-[901px]:gap-16">
+            <div class="order-1 rounded-2xl border-2 border-dashed border-white/50 p-2 shadow-xl transition-all
+            duration-300 hover:-translate-y-1 hover:border-solid hover:border-white min-[901px]:order-none">
+                <img src="images/partager-code.jpg"
+                    alt="Mains sur le clavier d’un ordinateur portable affichant du code" width="759" height="263"
+                    loading="lazy" class="aspect-[759/263] w-full rounded-xl object-cover">
             </div>
-            <div class="contents min-[601px]:block">
-                <h2 id="formateur-titre" class="text-center text-[1.6rem] font-extrabold min-[601px]:text-[1.8rem] mb-0 uppercase min-[601px]:mb-[1.8rem] min-[601px]:text-left">Partagez vos projets <span class="hidden min-[601px]:inline">avec Codeo</span></h2>
-                <ul class="order-2 flex flex-col gap-4 min-[601px]:order-none">
-                    <li class="flex items-start gap-[1.2rem] text-[0.95rem] leading-[1.4] min-[601px]:gap-6 min-[601px]:text-base"><i class="fa-solid fa-hand-holding-dollar mt-[0.2rem] w-[1.2rem] shrink-0 text-center text-black" aria-hidden="true"></i>Publiez vos projets et tutoriels de code</li>
-                    <li class="flex items-start gap-[1.2rem] text-[0.95rem] leading-[1.4] min-[601px]:gap-6 min-[601px]:text-base"><i class="fa-regular fa-heart mt-[0.2rem] w-[1.2rem] shrink-0 text-center text-black" aria-hidden="true"></i>Mise en avant de vos projets sur la plateforme</li>
-                    <li class="flex items-start gap-[1.2rem] text-[0.95rem] leading-[1.4] min-[601px]:gap-6 min-[601px]:text-base"><i class="fa-solid fa-pencil mt-[0.2rem] w-[1.2rem] shrink-0 text-center text-black" aria-hidden="true"></i>Contrôle total sur vos projets : contenu, langages, niveau</li>
+            <div class="contents min-[901px]:block">
+                <h2 id="partager-titre" class="uppercase mb-0 min-[901px]:mb-10 text-center text-[1.6rem] font-extrabold
+                text-white min-[601px]:text-[1.8rem] after:mx-auto after:mt-3 after:block after:h-1 after:w-14
+                after:rounded-full after:bg-white min-[601px]:text-left min-[601px]:after:mx-0">Partagez
+                    vos projets <span class="hidden min-[601px]:inline">avec Codeo</span></h2>
+                <ul class="order-2 flex flex-col gap-4 text-[0.95rem] text-slate-200 min-[601px]:text-base
+                min-[901px]:order-none">
+                    <li class="flex items-center gap-4">
+                        <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full
+                        border border-dashed border-white/60 bg-white/10 text-white shadow-sm">
+                            <i class="fa-solid fa-code-branch" aria-hidden="true"></i>
+                        </span>
+                        Publiez vos projets et tutoriels de code
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full
+                        border border-dashed border-white/60 bg-white/10 text-white shadow-sm">
+                            <i class="fa-solid fa-bullhorn" aria-hidden="true"></i>
+                        </span>
+                        Mise en avant de vos projets sur la plateforme
+                    </li>
+                    <li class="flex items-center gap-4">
+                        <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full
+                        border border-dashed border-white/60 bg-white/10 text-white shadow-sm">
+                            <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+                        </span>
+                        Contrôle total sur vos projets : contenu, langages, niveau
+                    </li>
                 </ul>
             </div>
         </section>
 
-        <section id="a-propos" class="grid grid-cols-1 bg-[#131c2e] min-[901px]:grid-cols-2" aria-labelledby="a-propos-titre">
-            <div class="bg-[#f4f4f4] px-[1.3rem] min-[601px]:px-[5.8vw] py-12 min-[901px]:py-32">
-                <h2 id="a-propos-titre" class="mb-10 text-center text-[1.6rem] font-extrabold min-[601px]:text-[1.8rem] min-[601px]:text-left uppercase">À propos de Codeo</h2>
-                <p class="my-4 text-[0.9rem] leading-[1.8]">Chez Codeo, nous pensons que le meilleur moyen d’apprendre à coder est de créer des projets concrets.
-                    Chaque parcours associe théorie, exercices et projets pratiques, du premier « Hello World » jusqu’à
-                    une application complète.</p>
-                <p class="my-4 text-[0.9rem] leading-[1.8]">Notre plateforme couvre les langages les plus utilisés et les assistants IA qui aident les développeurs
-                    au quotidien. Chacun avance à son rythme, en autonomie, avec un contenu clair et vérifié.</p>
+        <section id="a-propos" aria-labelledby="a-propos-titre" class="grid grid-cols-1 bg-gradient-to-br from-[#0a0a0a] via-[#131c2e] to-[#1c1c1c] text-white
+        min-[901px]:grid-cols-2">
+            <div class="px-[1.3rem] min-[601px]:px-[5.8vw] py-12 min-[901px]:py-24">
+                <h2 id="a-propos-titre" class="uppercase mb-10 text-center text-[1.6rem] font-extrabold text-white
+                min-[601px]:text-[1.8rem] after:mx-auto after:mt-3 after:block after:h-1 after:w-14
+                after:rounded-full after:bg-white min-[601px]:text-left min-[601px]:after:mx-0">
+                    À propos de Codeo
+                </h2>
+                <p class="text-[0.95rem] leading-[1.8] text-slate-300">
+                    Chez Codeo, nous pensons que le meilleur moyen d’apprendre à coder est de créer des
+                    projets concrets. Chaque parcours associe théorie, exercices et projets pratiques, du
+                    premier « Hello World » jusqu’à une application complète.
+                </p>
+                <p class="mt-4 text-[0.95rem] leading-[1.8] text-slate-300">
+                    Notre plateforme couvre les langages les plus utilisés et les assistants IA qui aident les
+                    développeurs au quotidien. Chacun avance à son rythme, en autonomie, avec un contenu clair
+                    et vérifié.
+                </p>
             </div>
-            <div class="flex min-h-[19rem] items-center justify-center p-12 min-[901px]:min-h-0">
-                <img src="images/logov3.png" alt="Logo Codeo" width="430" height="155" class="h-auto w-3/5 max-w-[22rem] object-contain" loading="lazy">
+            <div class="flex min-h-[16rem] items-center justify-center border-t border-dashed border-white/20 p-12
+            bg-[#0a0a0a]/60 bg-[url('images/header-tech.svg')] bg-[length:1440px_120px] bg-center bg-no-repeat
+            min-[901px]:border-l min-[901px]:border-t-0">
+                <div class="group rounded-2xl border-2 border-dashed border-white/50 bg-white/5 px-8 py-6
+                backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-solid
+                hover:border-white hover:bg-white/10">
+                    <img src="images/logo-codeo-texte.png" alt="Logo Codeo" width="643" height="160" loading="lazy"
+                        class="h-auto w-full max-w-[18rem] transition-transform duration-300 group-hover:scale-105">
+                </div>
             </div>
         </section>
 
-        <section id="contact" class="px-[1.3rem] min-[601px]:px-[5.8vw] pb-12 pt-10 text-center min-[601px]:pb-[4.5rem] min-[601px]:pt-14" aria-labelledby="contact-titre">
-            <h2 id="contact-titre" class="mb-[2.8rem] inline-block text-center text-[1.6rem] font-extrabold min-[601px]:text-[1.8rem] uppercase min-[601px]:border-b min-[601px]:border-[#b5b5b5] min-[601px]:px-8 min-[601px]:pb-6">Nous contacter</h2>
-            <form action="#" method="post" class="mx-auto grid max-w-[80rem] grid-cols-1 gap-4 min-[601px]:grid-cols-2 min-[601px]:gap-x-12 min-[601px]:gap-y-8 min-[1101px]:gap-x-[7.5rem] min-[1101px]:gap-y-12">
+        <section id="contact" aria-labelledby="contact-titre"
+            class="bg-white px-[1.3rem] min-[601px]:px-[5.8vw] py-12 min-[601px]:py-16">
+            <h2 id="contact-titre" class="uppercase mb-10 text-center text-[1.6rem] font-extrabold text-[#131c2e] min-[601px]:text-[1.8rem]
+            after:mx-auto after:mt-3 after:block after:h-1 after:w-14 after:rounded-full
+            after:bg-[#131c2e]">Nous contacter</h2>
+            <form action="#" method="post" class="mx-auto grid max-w-[60rem] grid-cols-1 gap-4 min-[601px]:grid-cols-2
+            min-[601px]:gap-6">
                 <label for="contact-nom" class="sr-only">Nom</label>
-                <input id="contact-nom" name="nom" type="text" placeholder="Nom" autocomplete="name" required class="w-full rounded-none bg-[#131c2e] px-4 py-3 text-[0.85rem] text-white placeholder:text-white focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-black">
+                <input id="contact-nom" name="nom" type="text" placeholder="Nom" autocomplete="name" required class="w-full rounded-lg border border-slate-700 bg-[#131c2e] px-4 py-3 text-[0.9rem]
+                text-white placeholder:text-slate-400 focus:border-white
+                focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px]
+                focus-visible:outline-black">
                 <label for="contact-email" class="sr-only">Email</label>
-                <input id="contact-email" name="email" type="email" placeholder="Email" autocomplete="email" required class="w-full rounded-none bg-[#131c2e] px-4 py-3 text-[0.85rem] text-white placeholder:text-white focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-black">
+                <input id="contact-email" name="email" type="email" placeholder="Email" autocomplete="email" required
+                    class="w-full rounded-lg border border-slate-700 bg-[#131c2e] px-4 py-3 text-[0.9rem]
+                text-white placeholder:text-slate-400 focus:border-white
+                focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px]
+                focus-visible:outline-black">
                 <label for="contact-message" class="sr-only">Votre message</label>
-                <textarea id="contact-message" name="message" rows="6" placeholder="Votre message" required class="col-span-full min-h-[10rem] w-full resize-y rounded-none bg-[#131c2e] px-4 py-3 text-[0.85rem] text-white placeholder:text-white"></textarea>
-                <button type="submit" class="col-span-full w-full justify-self-center rounded bg-black px-[1.3rem] py-[0.6rem] text-center text-[0.8rem] font-medium text-white transition-opacity duration-200 hover:opacity-85 min-[601px]:max-w-[18rem] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-black">Envoyer</button>
+                <textarea id="contact-message" name="message" rows="6" placeholder="Votre message" required class="col-span-full min-h-[10rem] resize-y w-full rounded-lg border border-slate-700
+                bg-[#131c2e] px-4 py-3 text-[0.9rem] text-white placeholder:text-slate-400
+                focus:border-white focus-visible:outline focus-visible:outline-[3px]
+                focus-visible:outline-offset-[3px] focus-visible:outline-black"></textarea>
+                <button type="submit" class="col-span-full w-full justify-self-center rounded-full bg-[#131c2e] px-6 py-3
+                text-[0.85rem] font-semibold text-white shadow-md transition hover:-translate-y-0.5
+                hover:bg-[#1e2c47] hover:shadow-lg min-[601px]:max-w-[18rem] focus-visible:outline
+                focus-visible:outline-[3px] focus-visible:outline-offset-[3px]
+                focus-visible:outline-black">Envoyer</button>
             </form>
         </section>
-    </main>
 
-    <footer class="border-t-[0.9rem] [border-image:linear-gradient(90deg,#cbcbcb,#2d2d2d)_1] bg-stone-900 px-[1.3rem] min-[601px]:px-[5.8vw] pb-12 pt-10 text-center text-white min-[601px]:pb-24 min-[601px]:pt-[4.5rem] min-[601px]:text-left">
-        <div class="grid grid-cols-1 justify-items-center gap-8 min-[601px]:grid-cols-2 min-[601px]:items-start min-[601px]:justify-items-stretch min-[601px]:border-b-2 min-[601px]:border-black min-[601px]:pb-[1.8rem] min-[1101px]:grid-cols-[2fr_1fr_1.5fr_auto]">
-            <img src="images/logov3.png" alt="Codeo" width="430" height="155" class="h-auto w-[12.5rem] object-contain" loading="lazy">
-            <nav aria-labelledby="mentions-titre">
-                <h2 id="mentions-titre" class="mb-4 text-[0.85rem] font-bold">Mentions légales</h2>
-                <ul class="text-[0.8rem] leading-[1.6]">
-                    <li><a href="#" class="hover:text-white focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-white">CGU</a></li>
-                    <li><a href="#" class="hover:text-white focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-white">CGV</a></li>
-                    <li><a href="#" class="hover:text-white focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-white">FAQ</a></li>
-                    <li><a href="#contact" class="hover:text-white focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-white">Contact</a></li>
-                </ul>
-            </nav>
+    </main>
+    <footer class="border-t-4 [border-image:linear-gradient(90deg,#ffffff,#8a8a8a_55%,#2a2a2a)_1]
+            bg-gradient-to-br from-[#0a0a0a] via-[#131c2e] to-[#1c1c1c] px-[1.3rem]
+            min-[601px]:px-[5.8vw] pb-8 pt-12 text-center text-white min-[601px]:text-left">
+        <div class="grid grid-cols-1 justify-items-center gap-8 min-[601px]:grid-cols-3
+                min-[601px]:items-start min-[601px]:justify-items-stretch">
+            <img src="images/logo-codeo-texte.png" alt="Codeo" width="643" height="160" loading="lazy"
+                class="h-auto w-[11rem]">
             <div>
-                <h2 class="mb-4 text-[0.85rem] font-bold">Coordonnées</h2>
+                <h2 class="mb-3 text-[0.85rem] font-bold uppercase tracking-wider text-white/60">
+                    Mentions légales
+                </h2>
+                <ul class="text-[0.85rem] leading-[1.8] text-slate-200">
+                    <li>CGU</li>
+                    <li>CGV</li>
+                    <li>FAQ</li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="mb-3 text-[0.85rem] font-bold uppercase tracking-wider text-white/60">
+                    Coordonnées
+                </h2>
                 <address class="not-italic">
-                    <ul class="inline-block text-left text-[0.8rem] leading-[1.6] min-[601px]:block">
-                        <li class="mb-[0.3rem] flex items-start gap-4 min-[601px]:mb-0"><i class="fa-solid fa-location-dot mt-1 w-4 text-center text-white" aria-hidden="true"></i><span>1 place
-                                république,<br>75003 Paris</span></li>
-                        <li class="mb-[0.3rem] flex items-start gap-4 min-[601px]:mb-0"><i class="fa-solid fa-phone mt-1 w-4 text-center text-white" aria-hidden="true"></i><a
-                                href="tel:+33107333409" class="hover:text-white focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-white">01.07.33.34.09</a></li>
-                        <li class="mb-[0.3rem] flex items-start gap-4 min-[601px]:mb-0"><i class="fa-regular fa-envelope mt-1 w-4 text-center text-white" aria-hidden="true"></i><a
-                                href="mailto:contact@codeo.fr" class="hover:text-white focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-white">contact@codeo.fr</a></li>
+                    <ul class="inline-block space-y-2.5 text-left text-[0.85rem] text-slate-200 min-[601px]:block">
+                        <li class="flex items-center gap-3">
+                            <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full
+                                    border border-dashed border-white/50 bg-white/10 text-xs text-white">
+                                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                            </span>
+                            <span>1 place république, 75003 Paris</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full
+                                    border border-dashed border-white/50 bg-white/10 text-xs text-white">
+                                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                            </span>
+                            <span>01.07.33.34.09</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full
+                                    border border-dashed border-white/50 bg-white/10 text-xs text-white">
+                                <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                            </span>
+                            <span>contact@codeo.fr</span>
+                        </li>
                     </ul>
                 </address>
             </div>
-            <div class="hidden flex-col gap-[0.7rem] min-[601px]:flex">
-                <a href="#" class="inline-flex items-center justify-center rounded-lg border-2 border-transparent bg-white px-6 py-3 text-center font-['Montserrat',sans-serif] text-[0.8rem] font-semibold text-[#131c2e] no-underline shadow-md transition-all duration-300 ease-out hover:-translate-y-1 hover:border-black hover:opacity-85 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-white">Connexion</a>
-                <a href="#" class="inline-block rounded-full bg-black px-6 py-3 text-center text-[0.8rem] font-medium text-white no-underline transition-opacity duration-200 hover:opacity-85 focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-white">Inscription</a>
-            </div>
         </div>
+        <p class="mt-10 pt-6 text-center text-[0.8rem] text-white/60">
+            © Codeo - 2026
+        </p>
     </footer>
+
 </body>
 
 </html>
